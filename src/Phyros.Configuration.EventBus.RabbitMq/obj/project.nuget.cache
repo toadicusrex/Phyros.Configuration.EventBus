@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "Omhll+Pe8Ro=",
+  "success": true,
+  "projectFilePath": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.RabbitMq\\Phyros.Configuration.EventBus.RabbitMq.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\toddb\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\toddb\\.nuget\\packages\\rabbitmq.client\\6.5.0\\rabbitmq.client.6.5.0.nupkg.sha512",
+    "C:\\Users\\toddb\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
+    "C:\\Users\\toddb\\.nuget\\packages\\system.threading.channels\\7.0.0\\system.threading.channels.7.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

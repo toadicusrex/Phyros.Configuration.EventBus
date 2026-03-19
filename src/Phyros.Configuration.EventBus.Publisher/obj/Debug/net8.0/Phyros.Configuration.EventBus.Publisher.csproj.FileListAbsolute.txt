@@ -1,0 +1,16 @@
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.Publisher\obj\Debug\net8.0\Phyros.Configuration.EventBus.Publisher.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.Publisher\obj\Debug\net8.0\Phyros.Configuration.EventBus.Publisher.AssemblyInfoInputs.cache
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.Publisher\obj\Debug\net8.0\Phyros.Configuration.EventBus.Publisher.AssemblyInfo.cs
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.Publisher\obj\Debug\net8.0\Phyros.Configuration.EventBus.Publisher.csproj.CoreCompileInputs.cache
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.Publisher\obj\Debug\net8.0\Phyros.Configuration.EventBus.Publisher.sourcelink.json
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.Publisher\bin\Debug\net8.0\Phyros.Configuration.EventBus.Publisher.deps.json
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.Publisher\bin\Debug\net8.0\Phyros.Configuration.EventBus.Publisher.dll
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.Publisher\bin\Debug\net8.0\Phyros.Configuration.EventBus.Publisher.pdb
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.Publisher\bin\Debug\net8.0\Phyros.Configuration.EventBus.EventModels.dll
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.Publisher\bin\Debug\net8.0\Phyros.Configuration.EventBus.EventModels.pdb
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.Publisher\obj\Debug\net8.0\Phyros.Configuration.EventBus.Publisher.csproj.AssemblyReference.cache
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.Publisher\obj\Debug\net8.0\Phyros.C.218A80CC.Up2Date
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.Publisher\obj\Debug\net8.0\Phyros.Configuration.EventBus.Publisher.dll
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.Publisher\obj\Debug\net8.0\refint\Phyros.Configuration.EventBus.Publisher.dll
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.Publisher\obj\Debug\net8.0\Phyros.Configuration.EventBus.Publisher.pdb
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.Publisher\obj\Debug\net8.0\ref\Phyros.Configuration.EventBus.Publisher.dll

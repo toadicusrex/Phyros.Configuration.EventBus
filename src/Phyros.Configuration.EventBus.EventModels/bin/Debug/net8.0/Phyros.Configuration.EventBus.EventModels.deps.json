@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Phyros.Configuration.EventBus.EventModels/1.0.0": {
+        "runtime": {
+          "Phyros.Configuration.EventBus.EventModels.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Phyros.Configuration.EventBus.EventModels/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

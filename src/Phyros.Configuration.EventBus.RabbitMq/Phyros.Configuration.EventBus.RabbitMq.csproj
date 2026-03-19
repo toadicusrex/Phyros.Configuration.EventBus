@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="RabbitMQ.Client" Version="6.5.0" />
+    <ProjectReference Include="..\Phyros.Configuration.EventBus.EventModels\Phyros.Configuration.EventBus.EventModels.csproj" />
+    <ProjectReference Include="..\Phyros.Configuration.EventBus.Publisher\Phyros.Configuration.EventBus.Publisher.csproj" />
+    <ProjectReference Include="..\Phyros.Configuration.EventBus.Subscriber\Phyros.Configuration.EventBus.Subscriber.csproj" />
+  </ItemGroup>
+
+</Project>

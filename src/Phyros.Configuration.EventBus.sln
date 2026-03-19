@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Phyros.Configuration.EventBus.Publisher", "Phyros.Configuration.EventBus.Publisher\Phyros.Configuration.EventBus.Publisher.csproj", "{AB85A9AB-48B3-496A-8DC7-B70E387A6E94}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Phyros.Configuration.EventBus.Subscriber", "Phyros.Configuration.EventBus.Subscriber\Phyros.Configuration.EventBus.Subscriber.csproj", "{CAFFEC7B-8F0E-4715-9C6E-D42D1647EC05}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Phyros.Configuration.EventBus.EventModels", "Phyros.Configuration.EventBus.EventModels\Phyros.Configuration.EventBus.EventModels.csproj", "{51A5E45C-2957-388B-E73D-5F5036AE1041}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Phyros.Configuration.EventBus.RabbitMq", "Phyros.Configuration.EventBus.RabbitMq\Phyros.Configuration.EventBus.RabbitMq.csproj", "{0AA8E1A9-EF64-4DB2-8AC4-2040C6DE367D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Phyros.Configuration.EventBus.RabbitMq.Tests", "Phyros.Configuration.EventBus.RabbitMq.Tests\Phyros.Configuration.EventBus.RabbitMq.Tests.csproj", "{A7B8714A-B465-03EA-C8DE-5CC1622F1359}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AB85A9AB-48B3-496A-8DC7-B70E387A6E94}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB85A9AB-48B3-496A-8DC7-B70E387A6E94}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB85A9AB-48B3-496A-8DC7-B70E387A6E94}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB85A9AB-48B3-496A-8DC7-B70E387A6E94}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CAFFEC7B-8F0E-4715-9C6E-D42D1647EC05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CAFFEC7B-8F0E-4715-9C6E-D42D1647EC05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CAFFEC7B-8F0E-4715-9C6E-D42D1647EC05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CAFFEC7B-8F0E-4715-9C6E-D42D1647EC05}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51A5E45C-2957-388B-E73D-5F5036AE1041}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51A5E45C-2957-388B-E73D-5F5036AE1041}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51A5E45C-2957-388B-E73D-5F5036AE1041}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51A5E45C-2957-388B-E73D-5F5036AE1041}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0AA8E1A9-EF64-4DB2-8AC4-2040C6DE367D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0AA8E1A9-EF64-4DB2-8AC4-2040C6DE367D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0AA8E1A9-EF64-4DB2-8AC4-2040C6DE367D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0AA8E1A9-EF64-4DB2-8AC4-2040C6DE367D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7B8714A-B465-03EA-C8DE-5CC1622F1359}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7B8714A-B465-03EA-C8DE-5CC1622F1359}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7B8714A-B465-03EA-C8DE-5CC1622F1359}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7B8714A-B465-03EA-C8DE-5CC1622F1359}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {350429FF-5B5E-4D09-96E7-F5DB66B009CA}
+	EndGlobalSection
+EndGlobal

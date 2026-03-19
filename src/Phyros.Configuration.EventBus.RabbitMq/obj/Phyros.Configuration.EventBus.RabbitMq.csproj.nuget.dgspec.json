@@ -1,0 +1,310 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.RabbitMq\\Phyros.Configuration.EventBus.RabbitMq.csproj": {}
+  },
+  "projects": {
+    "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.EventModels\\Phyros.Configuration.EventBus.EventModels.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.EventModels\\Phyros.Configuration.EventBus.EventModels.csproj",
+        "projectName": "Phyros.Configuration.EventBus.EventModels",
+        "projectPath": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.EventModels\\Phyros.Configuration.EventBus.EventModels.csproj",
+        "packagesPath": "C:\\Users\\toddb\\.nuget\\packages\\",
+        "outputPath": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.EventModels\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "D:\\NuGet.Config",
+          "C:\\Users\\toddb\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.pkg.github.com/toadicusrex/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.Publisher\\Phyros.Configuration.EventBus.Publisher.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.Publisher\\Phyros.Configuration.EventBus.Publisher.csproj",
+        "projectName": "Phyros.Configuration.EventBus.Publisher",
+        "projectPath": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.Publisher\\Phyros.Configuration.EventBus.Publisher.csproj",
+        "packagesPath": "C:\\Users\\toddb\\.nuget\\packages\\",
+        "outputPath": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.Publisher\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "D:\\NuGet.Config",
+          "C:\\Users\\toddb\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.pkg.github.com/toadicusrex/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.EventModels\\Phyros.Configuration.EventBus.EventModels.csproj": {
+                "projectPath": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.EventModels\\Phyros.Configuration.EventBus.EventModels.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.RabbitMq\\Phyros.Configuration.EventBus.RabbitMq.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.RabbitMq\\Phyros.Configuration.EventBus.RabbitMq.csproj",
+        "projectName": "Phyros.Configuration.EventBus.RabbitMq",
+        "projectPath": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.RabbitMq\\Phyros.Configuration.EventBus.RabbitMq.csproj",
+        "packagesPath": "C:\\Users\\toddb\\.nuget\\packages\\",
+        "outputPath": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.RabbitMq\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "D:\\NuGet.Config",
+          "C:\\Users\\toddb\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.pkg.github.com/toadicusrex/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.EventModels\\Phyros.Configuration.EventBus.EventModels.csproj": {
+                "projectPath": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.EventModels\\Phyros.Configuration.EventBus.EventModels.csproj"
+              },
+              "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.Publisher\\Phyros.Configuration.EventBus.Publisher.csproj": {
+                "projectPath": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.Publisher\\Phyros.Configuration.EventBus.Publisher.csproj"
+              },
+              "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.Subscriber\\Phyros.Configuration.EventBus.Subscriber.csproj": {
+                "projectPath": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.Subscriber\\Phyros.Configuration.EventBus.Subscriber.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "RabbitMQ.Client": {
+              "target": "Package",
+              "version": "[6.5.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.Subscriber\\Phyros.Configuration.EventBus.Subscriber.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.Subscriber\\Phyros.Configuration.EventBus.Subscriber.csproj",
+        "projectName": "Phyros.Configuration.EventBus.Subscriber",
+        "projectPath": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.Subscriber\\Phyros.Configuration.EventBus.Subscriber.csproj",
+        "packagesPath": "C:\\Users\\toddb\\.nuget\\packages\\",
+        "outputPath": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.Subscriber\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "D:\\NuGet.Config",
+          "C:\\Users\\toddb\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.pkg.github.com/toadicusrex/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.EventModels\\Phyros.Configuration.EventBus.EventModels.csproj": {
+                "projectPath": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.EventModels\\Phyros.Configuration.EventBus.EventModels.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

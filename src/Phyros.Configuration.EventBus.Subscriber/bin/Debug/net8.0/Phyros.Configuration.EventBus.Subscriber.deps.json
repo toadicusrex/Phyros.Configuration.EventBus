@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Phyros.Configuration.EventBus.Subscriber/1.0.0": {
+        "dependencies": {
+          "Phyros.Configuration.EventBus.EventModels": "1.0.0"
+        },
+        "runtime": {
+          "Phyros.Configuration.EventBus.Subscriber.dll": {}
+        }
+      },
+      "Phyros.Configuration.EventBus.EventModels/1.0.0": {
+        "runtime": {
+          "Phyros.Configuration.EventBus.EventModels.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Phyros.Configuration.EventBus.Subscriber/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Phyros.Configuration.EventBus.EventModels/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "h2hNhSWMvv8=",
+  "success": true,
+  "projectFilePath": "D:\\Projects\\Phyros.Configuration.EventBus\\src\\Phyros.Configuration.EventBus.Subscriber\\Phyros.Configuration.EventBus.Subscriber.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\toddb\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

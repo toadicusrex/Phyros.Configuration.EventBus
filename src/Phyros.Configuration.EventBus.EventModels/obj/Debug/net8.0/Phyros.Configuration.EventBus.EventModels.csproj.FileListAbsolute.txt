@@ -1,0 +1,12 @@
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.EventModels\bin\Debug\net8.0\Phyros.Configuration.EventBus.EventModels.deps.json
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.EventModels\bin\Debug\net8.0\Phyros.Configuration.EventBus.EventModels.dll
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.EventModels\bin\Debug\net8.0\Phyros.Configuration.EventBus.EventModels.pdb
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.EventModels\obj\Debug\net8.0\Phyros.Configuration.EventBus.EventModels.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.EventModels\obj\Debug\net8.0\Phyros.Configuration.EventBus.EventModels.AssemblyInfoInputs.cache
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.EventModels\obj\Debug\net8.0\Phyros.Configuration.EventBus.EventModels.AssemblyInfo.cs
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.EventModels\obj\Debug\net8.0\Phyros.Configuration.EventBus.EventModels.csproj.CoreCompileInputs.cache
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.EventModels\obj\Debug\net8.0\Phyros.Configuration.EventBus.EventModels.sourcelink.json
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.EventModels\obj\Debug\net8.0\Phyros.Configuration.EventBus.EventModels.dll
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.EventModels\obj\Debug\net8.0\refint\Phyros.Configuration.EventBus.EventModels.dll
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.EventModels\obj\Debug\net8.0\Phyros.Configuration.EventBus.EventModels.pdb
+D:\Projects\Phyros.Configuration.EventBus\src\Phyros.Configuration.EventBus.EventModels\obj\Debug\net8.0\ref\Phyros.Configuration.EventBus.EventModels.dll
